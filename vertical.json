@@ -11,8 +11,7 @@
     "court_opinion"
   ],
   "sources": [
-    "legal",
-    "law"
+    "legal"
   ],
   "tagline": "Interrogate law by fact pattern and meaning.",
   "placeholder": "Describe the case question, conflict, or legal theory.",
@@ -22,5 +21,7 @@
     "an insurer denying coverage through an ambiguous exclusion"
   ],
   "accent": "#d7d5c8",
-  "renderer": "law-v1"
+  "renderer": "law-v1",
+  "mode": "passthrough",
+  "field_dir": "/Users/joeltroutii/ARBITER_VERTICAL_FIELDS/law"
 }
