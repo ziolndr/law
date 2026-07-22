@@ -1,0 +1,9 @@
+{
+  "name": "agi-law",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Interrogate law by fact pattern and meaning.",
+  "scripts": {
+    "dev": "python3 server.py --port 8816"
+  }
+}

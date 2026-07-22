@@ -1,0 +1,26 @@
+{
+  "slug": "law",
+  "name": "LAW",
+  "repo": "agi-law",
+  "domain": "law.actualgeneralintelligence.com",
+  "filter": "law",
+  "types": [
+    "law",
+    "case",
+    "legal",
+    "court_opinion"
+  ],
+  "sources": [
+    "legal",
+    "law"
+  ],
+  "tagline": "Interrogate law by fact pattern and meaning.",
+  "placeholder": "Describe the case question, conflict, or legal theory.",
+  "examples": [
+    "cases where delay became evidence of bad faith",
+    "authority distinguishing control from mere influence",
+    "an insurer denying coverage through an ambiguous exclusion"
+  ],
+  "accent": "#d7d5c8",
+  "renderer": "law-v1"
+}

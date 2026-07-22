@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "vertical": "law",
+  "product": "LAW",
+  "domain": "law.actualgeneralintelligence.com",
+  "renderer": "law-v1",
+  "release_id": "20260722T195158Z",
+  "created_at": "2026-07-22T19:52:00.311480+00:00",
+  "measurement": {
+    "dimensions": 72,
+    "use_freq": true
+  },
+  "admission": {
+    "types": [
+      "law",
+      "case",
+      "legal",
+      "court_opinion"
+    ],
+    "bridge_sources": [
+      "legal",
+      "law"
+    ]
+  },
+  "count": 383,
+  "units": 5,
+  "shards": [
+    {
+      "source": "legal",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/legal/shard-000001/manifest.json",
+      "count": 100,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T16:40:12.131029+00:00"
+    },
+    {
+      "source": "legal",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/legal/shard-000002/manifest.json",
+      "count": 100,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T08:38:05.656605+00:00"
+    },
+    {
+      "source": "legal",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/legal/shard-000003/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T13:19:57.397385+00:00"
+    },
+    {
+      "source": "legal",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/legal/shard-000004/manifest.json",
+      "count": 88,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:22:08.854295+00:00"
+    },
+    {
+      "source": "legal",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/legal/shard-000005/manifest.json",
+      "count": 91,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:01:31.603522+00:00"
+    }
+  ],
+  "universal_snapshot": {
+    "count": 2304804,
+    "units": 6438,
+    "updated_at": "2026-07-22T11:27:14+00:00"
+  }
+}
